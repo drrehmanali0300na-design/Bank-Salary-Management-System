@@ -1,0 +1,622 @@
+/* =====================================================
+                    LOGIN PAGE - PART 1
+            LAYOUT, LEFT SIDE & RIGHT SIDE
+===================================================== */
+
+/* ======================================
+        LOGIN CONTAINER
+====================================== */
+
+.login-container{
+
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+
+}
+
+/* ======================================
+        LEFT SIDE
+====================================== */
+
+.login-left{
+
+    width:50%;
+
+    background:linear-gradient(135deg,#0D47A1,#1565C0,#1E88E5);
+
+    color:#ffffff;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:60px;
+
+}
+
+.bank-logo{
+
+    width:130px;
+    height:130px;
+
+    background:#ffffff;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+    transition:.4s;
+
+}
+
+.bank-logo:hover{
+
+    transform:rotate(360deg) scale(1.08);
+
+}
+
+.bank-logo i{
+
+    font-size:60px;
+
+    color:#1565C0;
+
+}
+
+.login-left h1{
+
+    font-size:38px;
+
+    margin-bottom:15px;
+
+    text-align:center;
+
+    font-weight:700;
+
+}
+
+.login-left p{
+
+    font-size:18px;
+
+    text-align:center;
+
+    opacity:.9;
+
+    line-height:1.7;
+
+}
+
+/* ======================================
+        RIGHT SIDE
+====================================== */
+
+.login-right{
+
+    width:50%;
+
+    background:#ffffff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+/* =====================================================
+                    LOGIN PAGE - PART 2
+              LOGIN FORM & INPUT FIELDS
+===================================================== */
+
+/* ======================================
+        LOGIN FORM
+====================================== */
+
+.login-form{
+
+    width:430px;
+
+    background:#ffffff;
+
+    padding:45px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.10);
+
+}
+
+.login-form h2{
+
+    font-size:34px;
+
+    color:#222222;
+
+    margin-bottom:10px;
+
+}
+
+.login-form p{
+
+    color:#666666;
+
+    margin-bottom:35px;
+
+    line-height:1.6;
+
+}
+
+/* ======================================
+        INPUT BOX
+====================================== */
+
+.input-box{
+
+    margin-bottom:25px;
+
+}
+
+.input-box label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#444444;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+/* ======================================
+        INPUT FIELD
+====================================== */
+
+.input-field{
+
+    width:100%;
+
+    height:58px;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 18px;
+
+    border:2px solid #D9E3F0;
+
+    border-radius:12px;
+
+    background:#ffffff;
+
+    transition:.3s;
+
+}
+
+.input-field:hover{
+
+    border-color:#1565C0;
+
+}
+
+.input-field:focus-within{
+
+    border-color:#1565C0;
+
+    box-shadow:0 0 12px rgba(21,101,192,.20);
+
+}
+
+.input-field i{
+
+    color:#1565C0;
+
+    font-size:18px;
+
+}
+
+.input-field input{
+
+    width:100%;
+
+    height:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    padding-left:15px;
+
+    font-size:16px;
+
+    color:#222222;
+
+}
+
+/* ======================================
+        PLACEHOLDER
+====================================== */
+
+.input-field input::placeholder{
+
+    color:#94A3B8;
+
+}
+
+/* ======================================
+        PASSWORD ICON
+====================================== */
+
+#togglePassword{
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#togglePassword:hover{
+
+    color:#0D47A1;
+
+}
+/* =====================================================
+                    LOGIN PAGE - PART 3
+      REMEMBER, BUTTON, ANIMATION & RESPONSIVE
+===================================================== */
+
+/* ======================================
+        REMEMBER SECTION
+====================================== */
+
+.remember{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+    font-size:14px;
+
+}
+
+.remember label{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:#555555;
+
+    cursor:pointer;
+
+}
+
+.remember input{
+
+    accent-color:#1565C0;
+
+}
+
+.remember a{
+
+    color:#1565C0;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.remember a:hover{
+
+    color:#0D47A1;
+
+    text-decoration:underline;
+
+}
+
+/* ======================================
+        LOGIN BUTTON
+====================================== */
+
+#loginBtn{
+
+    width:100%;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#1565C0;
+
+    color:#ffffff;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#loginBtn:hover{
+
+    background:#0D47A1;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(21,101,192,.30);
+
+}
+
+#loginBtn:active{
+
+    transform:scale(.98);
+
+}
+
+/* ======================================
+        FADE ANIMATION
+====================================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.login-left{
+
+    animation:fadeIn .8s ease;
+
+}
+
+.login-right{
+
+    animation:fadeIn 1s ease;
+
+}
+
+/* ======================================
+        SCROLLBAR
+====================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#1565C0;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ECF0F3;
+
+}
+
+/* ======================================
+        RESPONSIVE
+====================================== */
+
+@media(max-width:991px){
+
+    .login-container{
+
+        flex-direction:column;
+
+    }
+
+    .login-left{
+
+        width:100%;
+
+        height:35vh;
+
+        padding:40px;
+
+    }
+
+    .login-right{
+
+        width:100%;
+
+        height:65vh;
+
+    }
+
+    .login-form{
+
+        width:90%;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .login-form{
+
+        padding:35px;
+
+    }
+
+    .login-form h2{
+
+        font-size:28px;
+
+    }
+
+    .login-left h1{
+
+        font-size:30px;
+
+    }
+
+    .login-left p{
+
+        font-size:16px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .bank-logo{
+
+        width:90px;
+
+        height:90px;
+
+    }
+
+    .bank-logo i{
+
+        font-size:42px;
+
+    }
+
+    .login-form{
+
+        width:95%;
+
+        padding:25px;
+
+    }
+
+    .remember{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:12px;
+
+    }
+
+}
+/* ======================================
+        PAGINATION CONTAINER
+====================================== */
+
+.table-pagination{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 35px;
+    background:#fff;
+    border-top:1px solid #e5e7eb;
+    margin-top:20px;
+}
+
+/* INFO TEXT */
+.pagination-info{
+    color:#64748B;
+    font-size:14px;
+}
+
+/* PAGINATION LIST */
+.pagination{
+    display:flex;
+    list-style:none;
+    gap:8px;
+    align-items:center;
+}
+
+/* PAGE ITEM */
+.page-item a{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    width:40px;
+    height:40px;
+
+    border-radius:10px;
+
+    text-decoration:none;
+
+    color:#0F172A;
+
+    background:#F1F5F9;
+
+    transition:.3s;
+    font-weight:500;
+}
+
+/* HOVER */
+.page-item a:hover{
+    background:#2563EB;
+    color:#fff;
+}
+
+/* ACTIVE PAGE */
+.page-item.active a{
+    background:#2563EB;
+    color:#fff;
+}
+
+/* DISABLED */
+.page-item.disabled a{
+    pointer-events:none;
+    opacity:0.4;
+}
+
+/* DOTS */
+.page-item.dots a{
+    background:transparent;
+    pointer-events:none;
+}

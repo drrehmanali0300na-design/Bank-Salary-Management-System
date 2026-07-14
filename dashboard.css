@@ -1,0 +1,1886 @@
+/* =====================================================
+                DASHBOARD PAGE - PART 1
+        LAYOUT • SIDEBAR • TOP NAVBAR
+===================================================== */
+
+/* ======================================
+        DASHBOARD LAYOUT
+====================================== */
+
+.dashboard-container{
+
+    display:flex;
+
+    min-height:100vh;
+
+    background:#F4F7FC;
+
+}
+
+/* ======================================
+            SIDEBAR
+====================================== */
+
+.sidebar{
+
+    width:270px;
+
+    background:#0F172A;
+
+    color:#ffffff;
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    height:100vh;
+
+    overflow-y:auto;
+
+    padding:25px 20px;
+
+}
+
+/* ======================================
+            LOGO
+====================================== */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:45px;
+
+}
+
+.logo i{
+
+    font-size:38px;
+
+    color:#3B82F6;
+
+}
+
+.logo h2{
+
+    font-size:28px;
+
+    font-weight:700;
+
+}
+
+/* ======================================
+            MENU
+====================================== */
+
+.menu{
+
+    list-style:none;
+
+}
+
+.menu li{
+
+    margin-bottom:10px;
+
+}
+
+.menu li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:15px 18px;
+
+    color:#CBD5E1;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+.menu li a i{
+
+    width:25px;
+
+    font-size:18px;
+
+}
+
+.menu li a:hover{
+
+    background:#1E293B;
+
+    color:#ffffff;
+
+}
+
+.menu li.active a{
+
+    background:#2563EB;
+
+    color:#ffffff;
+
+}
+
+/* ======================================
+        MAIN CONTENT
+====================================== */
+
+.main-content{
+
+    margin-left:270px;
+
+    width:calc(100% - 270px);
+
+    min-height:100vh;
+
+}
+
+/* ======================================
+            TOP NAVBAR
+====================================== */
+
+.top-navbar{
+
+    height:85px;
+
+    background:#ffffff;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 35px;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+    position:sticky;
+
+    top:0;
+
+    z-index:100;
+
+}
+
+/* ======================================
+        NAVBAR LEFT
+====================================== */
+
+.navbar-left h1{
+
+    font-size:30px;
+
+    color:#0F172A;
+
+}
+
+/* ======================================
+        NAVBAR RIGHT
+====================================== */
+
+.navbar-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+/* Search */
+
+.search-box{
+
+    width:320px;
+
+    height:50px;
+
+    background:#F1F5F9;
+
+    border-radius:12px;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 18px;
+
+}
+
+.search-box i{
+
+    color:#64748B;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    margin-left:12px;
+
+    font-size:15px;
+
+}
+
+/* Icons */
+
+.icon-btn{
+
+    width:48px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#EFF6FF;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.icon-btn i{
+
+    color:#2563EB;
+
+    font-size:18px;
+
+}
+
+.icon-btn:hover{
+
+    background:#2563EB;
+
+}
+
+.icon-btn:hover i{
+
+    color:#ffffff;
+
+}
+
+/* ======================================
+            PROFILE
+====================================== */
+
+.profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    cursor:pointer;
+
+}
+
+.profile img{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    border:3px solid #2563EB;
+
+}
+
+.profile h4{
+
+    color:#0F172A;
+
+    font-size:16px;
+
+}
+
+.profile small{
+
+    color:#64748B;
+
+    font-size:13px;
+
+}
+
+/* ======================================
+            RESPONSIVE
+====================================== */
+
+@media(max-width:992px){
+
+    .sidebar{
+
+        width:80px;
+
+    }
+
+    .logo h2,
+    .menu li a span{
+
+        display:none;
+
+    }
+
+    .main-content{
+
+        margin-left:80px;
+
+        width:calc(100% - 80px);
+
+    }
+
+    .search-box{
+
+        display:none;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .top-navbar{
+
+        padding:0 20px;
+
+    }
+
+    .navbar-left h1{
+
+        font-size:24px;
+
+    }
+
+}
+/* =====================================================
+                DASHBOARD PAGE - PART 2
+                STATISTICS CARDS
+===================================================== */
+
+/* ======================================
+        DASHBOARD CARDS
+====================================== */
+
+.dashboard-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    padding:35px;
+
+}
+
+/* ======================================
+            CARD
+====================================== */
+
+.dashboard-card{
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    cursor:pointer;
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.15);
+
+}
+
+/* Top Border */
+
+.dashboard-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:#2563EB;
+
+}
+
+/* ======================================
+            ICON
+====================================== */
+
+.card-icon{
+
+    width:75px;
+
+    height:75px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-shrink:0;
+
+}
+
+.card-icon i{
+
+    font-size:30px;
+
+    color:#ffffff;
+
+}
+
+/* ======================================
+            INFO
+====================================== */
+
+.card-info{
+
+    text-align:right;
+
+}
+
+.card-info h5{
+
+    color:#64748B;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    margin-bottom:8px;
+
+}
+
+.card-info h2{
+
+    color:#0F172A;
+
+    font-size:32px;
+
+    font-weight:700;
+
+    margin-bottom:8px;
+
+}
+
+.card-info span{
+
+    color:#16A34A;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+/* ======================================
+        CARD COLORS
+====================================== */
+
+.employees-card .card-icon{
+
+    background:#2563EB;
+
+}
+
+.salary-card .card-icon{
+
+    background:#16A34A;
+
+}
+
+.bonus-card .card-icon{
+
+    background:#F59E0B;
+
+}
+
+.tax-card .card-icon{
+
+    background:#DC2626;
+
+}
+
+/* Top Border Colors */
+
+.employees-card::before{
+
+    background:#2563EB;
+
+}
+
+.salary-card::before{
+
+    background:#16A34A;
+
+}
+
+.bonus-card::before{
+
+    background:#F59E0B;
+
+}
+
+.tax-card::before{
+
+    background:#DC2626;
+
+}
+
+/* ======================================
+        RESPONSIVE
+====================================== */
+
+@media(max-width:1200px){
+
+    .dashboard-cards{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .dashboard-cards{
+
+        grid-template-columns:1fr;
+
+        padding:20px;
+
+    }
+
+    .dashboard-card{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        gap:20px;
+
+    }
+
+    .card-info{
+
+        text-align:center;
+
+    }
+
+}
+/* =====================================================
+                DASHBOARD PAGE - PART 3
+         QUICK ACTIONS & RECENT TRANSACTIONS
+===================================================== */
+
+/* ======================================
+        DASHBOARD ROW
+====================================== */
+
+.dashboard-row{
+
+    display:grid;
+
+    grid-template-columns:1fr 2fr;
+
+    gap:30px;
+
+    padding:0 35px 35px;
+
+}
+
+/* ======================================
+        SECTION BOX
+====================================== */
+
+.quick-actions,
+.recent-transactions{
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+/* ======================================
+        SECTION TITLE
+====================================== */
+
+.section-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.section-title h2{
+
+    font-size:24px;
+
+    color:#0F172A;
+
+    font-weight:700;
+
+}
+
+.section-title span{
+
+    color:#64748B;
+
+    font-size:14px;
+
+}
+
+/* ======================================
+        QUICK ACTION BUTTONS
+====================================== */
+
+.quick-action-buttons{
+
+    display:grid;
+
+    gap:18px;
+
+}
+
+.quick-action-buttons button{
+
+    height:60px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#2563EB;
+
+    color:#ffffff;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.quick-action-buttons button:hover{
+
+    background:#1D4ED8;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 10px 20px rgba(37,99,235,.25);
+
+}
+
+.quick-action-buttons button i{
+
+    font-size:18px;
+
+}
+
+/* Different Button Colors */
+
+.quick-action-buttons .salary-btn{
+
+    background:#16A34A;
+
+}
+
+.quick-action-buttons .salary-btn:hover{
+
+    background:#15803D;
+
+}
+
+.quick-action-buttons .report-btn{
+
+    background:#F59E0B;
+
+}
+
+.quick-action-buttons .report-btn:hover{
+
+    background:#D97706;
+
+}
+
+.quick-action-buttons .employee-btn{
+
+    background:#2563EB;
+
+}
+
+.quick-action-buttons .employee-btn:hover{
+
+    background:#1D4ED8;
+
+}
+
+.quick-action-buttons .setting-btn{
+
+    background:#7C3AED;
+
+}
+
+.quick-action-buttons .setting-btn:hover{
+
+    background:#6D28D9;
+
+}
+
+/* ======================================
+        TABLE
+====================================== */
+
+.table-responsive{
+
+    overflow-x:auto;
+
+}
+
+.transaction-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    min-width:700px;
+
+}
+
+.transaction-table thead{
+
+    background:#F8FAFC;
+
+}
+
+.transaction-table th{
+
+    padding:18px;
+
+    text-align:left;
+
+    color:#2563EB;
+
+    font-size:15px;
+
+    font-weight:700;
+
+}
+
+.transaction-table td{
+
+    padding:18px;
+
+    border-top:1px solid #E5E7EB;
+
+    color:#334155;
+
+    font-size:15px;
+
+}
+
+.transaction-table tbody tr{
+
+    transition:.3s;
+
+}
+
+.transaction-table tbody tr:hover{
+
+    background:#F8FBFF;
+
+}
+
+/* ======================================
+        STATUS BADGES
+====================================== */
+
+.status{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:8px 16px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.status.paid{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+}
+
+.status.pending{
+
+    background:#FEF3C7;
+
+    color:#B45309;
+
+}
+
+.status.failed{
+
+    background:#FEE2E2;
+
+    color:#DC2626;
+
+}
+
+/* ======================================
+        RESPONSIVE
+====================================== */
+
+@media(max-width:1100px){
+
+    .dashboard-row{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .dashboard-row{
+
+        padding:20px;
+
+    }
+
+    .quick-actions,
+    .recent-transactions{
+
+        padding:20px;
+
+    }
+
+}
+/* =====================================================
+                DASHBOARD PAGE - PART 4
+            ANALYTICS & RECENT ACTIVITIES
+===================================================== */
+
+/* ======================================
+        ANALYTICS SECTION
+====================================== */
+
+.analytics-section{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:30px;
+
+    padding:0 35px 35px;
+
+}
+
+/* ======================================
+        COMMON BOX
+====================================== */
+
+.salary-chart,
+.recent-activities{
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+/* ======================================
+        SECTION TITLE
+====================================== */
+
+.analytics-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+.analytics-title h2{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:#0F172A;
+
+}
+
+.analytics-title span{
+
+    color:#64748B;
+
+    font-size:14px;
+
+}
+
+/* ======================================
+        CHART AREA
+====================================== */
+
+.chart-area{
+
+    height:320px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-end;
+
+    gap:18px;
+
+}
+
+/* ======================================
+        BAR
+====================================== */
+
+.chart-bar{
+
+    flex:1;
+
+    border-radius:14px 14px 0 0;
+
+    background:linear-gradient(180deg,#60A5FA,#2563EB);
+
+    position:relative;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.chart-bar:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 12px 20px rgba(37,99,235,.25);
+
+}
+
+/* Heights */
+
+.bar-1{height:120px;}
+.bar-2{height:170px;}
+.bar-3{height:220px;}
+.bar-4{height:180px;}
+.bar-5{height:270px;}
+.bar-6{height:210px;}
+.bar-7{height:300px;}
+
+/* Month */
+
+.chart-bar span{
+
+    position:absolute;
+
+    bottom:-35px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    color:#64748B;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+/* ======================================
+        ACTIVITY LIST
+====================================== */
+
+.activity-list{
+
+    list-style:none;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.activity-list li{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:15px;
+
+    padding:15px;
+
+    border-radius:14px;
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.activity-list li:hover{
+
+    background:#F8FAFC;
+
+    transform:translateX(6px);
+
+}
+
+.activity-icon{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:12px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#EFF6FF;
+
+    color:#2563EB;
+
+    font-size:18px;
+
+    flex-shrink:0;
+
+}
+
+.activity-content h4{
+
+    color:#0F172A;
+
+    font-size:16px;
+
+    margin-bottom:6px;
+
+}
+
+.activity-content p{
+
+    color:#64748B;
+
+    font-size:14px;
+
+    line-height:1.6;
+
+}
+
+/* ======================================
+        RESPONSIVE
+====================================== */
+
+@media(max-width:1200px){
+
+    .analytics-section{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .analytics-section{
+
+        padding:20px;
+
+    }
+
+    .chart-area{
+
+        height:250px;
+
+        gap:10px;
+
+    }
+
+    .chart-bar span{
+
+        font-size:12px;
+
+    }
+
+}
+/* =====================================================
+                DASHBOARD PAGE - PART 5
+          NOTIFICATIONS & TOP EMPLOYEES
+===================================================== */
+
+/* ======================================
+        DASHBOARD BOTTOM
+====================================== */
+
+.dashboard-bottom{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:30px;
+
+    padding:0 35px 35px;
+
+}
+
+/* ======================================
+        COMMON BOX
+====================================== */
+
+.notifications,
+.top-employees{
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+/* ======================================
+        SECTION TITLE
+====================================== */
+
+.dashboard-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.dashboard-title h2{
+
+    font-size:24px;
+
+    color:#0F172A;
+
+    font-weight:700;
+
+}
+
+.dashboard-title a{
+
+    color:#2563EB;
+
+    text-decoration:none;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+/* ======================================
+        NOTIFICATION ITEM
+====================================== */
+
+.notification-item{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:18px;
+
+    padding:18px;
+
+    margin-bottom:18px;
+
+    border-radius:16px;
+
+    background:#F8FAFC;
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.notification-item:last-child{
+
+    margin-bottom:0;
+
+}
+
+.notification-item:hover{
+
+    background:#EFF6FF;
+
+    transform:translateX(8px);
+
+}
+
+/* Icon */
+
+.notification-icon{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:14px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#2563EB;
+
+    color:#ffffff;
+
+    font-size:20px;
+
+    flex-shrink:0;
+
+}
+
+/* Text */
+
+.notification-content{
+
+    flex:1;
+
+}
+
+.notification-content h4{
+
+    color:#0F172A;
+
+    font-size:17px;
+
+    margin-bottom:6px;
+
+}
+
+.notification-content p{
+
+    color:#64748B;
+
+    font-size:14px;
+
+    line-height:1.6;
+
+}
+
+.notification-content span{
+
+    display:block;
+
+    margin-top:8px;
+
+    color:#94A3B8;
+
+    font-size:13px;
+
+}
+
+/* ======================================
+        TOP EMPLOYEE
+====================================== */
+
+.top-employee{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:18px 0;
+
+    border-bottom:1px solid #E5E7EB;
+
+    transition:.3s;
+
+}
+
+.top-employee:last-child{
+
+    border-bottom:none;
+
+}
+
+.top-employee:hover{
+
+    padding-left:10px;
+
+}
+
+/* Image */
+
+.top-employee img{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid #2563EB;
+
+}
+
+/* Info */
+
+.employee-text{
+
+    flex:1;
+
+}
+
+.employee-text h4{
+
+    color:#0F172A;
+
+    font-size:16px;
+
+    margin-bottom:5px;
+
+}
+
+.employee-text p{
+
+    color:#64748B;
+
+    font-size:14px;
+
+}
+
+/* Rating */
+
+.employee-rating{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+    padding:7px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+/* ======================================
+        RESPONSIVE
+====================================== */
+
+@media(max-width:1200px){
+
+    .dashboard-bottom{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .dashboard-bottom{
+
+        padding:20px;
+
+    }
+
+    .notification-item{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        align-items:center;
+
+    }
+
+    .top-employee{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .employee-rating{
+
+        margin-top:10px;
+
+    }
+
+}
+/* =====================================================
+                DASHBOARD PAGE - PART 6
+        LATEST PAYMENTS • ADMIN • FOOTER
+===================================================== */
+
+/* ======================================
+        FINAL SECTION
+====================================== */
+
+.dashboard-final{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:30px;
+
+    padding:0 35px 35px;
+
+}
+
+/* ======================================
+        COMMON BOX
+====================================== */
+
+.latest-payments,
+.admin-summary{
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+/* ======================================
+        SECTION TITLE
+====================================== */
+
+.final-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.final-title h2{
+
+    font-size:24px;
+
+    color:#0F172A;
+
+    font-weight:700;
+
+}
+
+.final-title a{
+
+    color:#2563EB;
+
+    text-decoration:none;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+/* ======================================
+        PAYMENT TABLE
+====================================== */
+
+.payment-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.payment-table thead{
+
+    background:#F8FAFC;
+
+}
+
+.payment-table th{
+
+    padding:18px;
+
+    text-align:left;
+
+    color:#2563EB;
+
+    font-size:15px;
+
+    font-weight:700;
+
+}
+
+.payment-table td{
+
+    padding:18px;
+
+    border-top:1px solid #E5E7EB;
+
+    color:#334155;
+
+    font-size:15px;
+
+}
+
+.payment-table tbody tr{
+
+    transition:.3s;
+
+}
+
+.payment-table tbody tr:hover{
+
+    background:#F8FBFF;
+
+}
+
+/* ======================================
+        PAYMENT STATUS
+====================================== */
+
+.payment-status{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:8px 16px;
+
+    border-radius:25px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.payment-status.success{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+}
+
+.payment-status.pending{
+
+    background:#FEF3C7;
+
+    color:#B45309;
+
+}
+
+.payment-status.failed{
+
+    background:#FEE2E2;
+
+    color:#DC2626;
+
+}
+
+/* ======================================
+        ADMIN SUMMARY
+====================================== */
+
+.admin-summary{
+
+    text-align:center;
+
+}
+
+.admin-summary img{
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:5px solid #2563EB;
+
+    margin-bottom:20px;
+
+}
+
+.admin-summary h3{
+
+    color:#0F172A;
+
+    font-size:24px;
+
+    margin-bottom:8px;
+
+}
+
+.admin-summary p{
+
+    color:#64748B;
+
+    margin-bottom:30px;
+
+}
+
+/* ======================================
+        ADMIN STATS
+====================================== */
+
+.admin-stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:15px;
+
+}
+
+.admin-stat{
+
+    background:#F8FAFC;
+
+    border-radius:14px;
+
+    padding:18px 10px;
+
+    transition:.3s;
+
+}
+
+.admin-stat:hover{
+
+    background:#2563EB;
+
+    transform:translateY(-4px);
+
+}
+
+.admin-stat h4{
+
+    color:#2563EB;
+
+    font-size:24px;
+
+    margin-bottom:6px;
+
+}
+
+.admin-stat span{
+
+    color:#64748B;
+
+    font-size:13px;
+
+}
+
+.admin-stat:hover h4,
+.admin-stat:hover span{
+
+    color:#ffffff;
+
+}
+
+/* ======================================
+        FOOTER
+====================================== */
+
+.dashboard-footer{
+
+    background:#0F172A;
+
+    color:#ffffff;
+
+    text-align:center;
+
+    padding:22px;
+
+    margin-top:10px;
+
+}
+
+.dashboard-footer p{
+
+    font-size:15px;
+
+    letter-spacing:.5px;
+
+}
+
+/* ======================================
+        RESPONSIVE
+====================================== */
+
+@media(max-width:1200px){
+
+    .dashboard-final{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .dashboard-final{
+
+        padding:20px;
+
+    }
+
+    .admin-stats{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .latest-payments{
+
+        overflow-x:auto;
+
+    }
+
+    .payment-table{
+
+        min-width:700px;
+
+    }
+
+}
